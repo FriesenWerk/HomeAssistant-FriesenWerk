@@ -1,0 +1,77 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "FriesenWerk",
+        "description": "Create the API key in the FriesenWerk customer portal under Energiemanagement. Each contract has its own key.",
+        "data": {
+          "api_key": "API-Key",
+          "url": "API URL"
+        },
+        "data_description": {
+          "url": "Only change this if FriesenWerk asks you to."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Renew API key",
+        "description": "The API key is invalid, e.g. because it was regenerated in the customer portal. Enter the current key.",
+        "data": {
+          "api_key": "API-Key"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The API key is invalid.",
+      "cannot_connect": "Cannot reach the price API.",
+      "no_tariff": "This contract has no dynamic tariff (yet). If you just created the API key, please try again in a few minutes."
+    },
+    "abort": {
+      "already_configured": "This API key is already configured.",
+      "reauth_successful": "The API key has been updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Settings",
+        "data": {
+          "vat": "VAT"
+        },
+        "data_description": {
+          "vat": "The API returns net prices. All prices are multiplied by this rate (like tax in evcc). 0 shows net prices."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "current_price": {
+        "name": "Current price"
+      },
+      "next_price": {
+        "name": "Next quarter-hour price"
+      },
+      "market_price": {
+        "name": "Current market price"
+      },
+      "surcharge": {
+        "name": "Sum of price components"
+      },
+      "network_fee": {
+        "name": "Current grid fee § 14a module 3"
+      },
+      "today_min": {
+        "name": "Today's minimum price"
+      },
+      "today_max": {
+        "name": "Today's maximum price"
+      },
+      "today_average": {
+        "name": "Today's average price"
+      },
+      "base_price": {
+        "name": "Base price"
+      }
+    }
+  }
+}

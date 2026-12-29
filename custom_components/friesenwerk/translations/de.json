@@ -1,0 +1,77 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "FriesenWerk",
+        "description": "Den API-Key erstellst du im FriesenWerk-Kundenportal unter Energiemanagement. Pro Vertrag gibt es einen eigenen Key.",
+        "data": {
+          "api_key": "API-Key",
+          "url": "API-Adresse"
+        },
+        "data_description": {
+          "url": "Nur ändern, wenn FriesenWerk dich darum bittet."
+        }
+      },
+      "reauth_confirm": {
+        "title": "API-Key erneuern",
+        "description": "Der API-Key ist ungültig, z. B. weil er im Kundenportal neu erzeugt wurde. Trage den aktuellen Key ein.",
+        "data": {
+          "api_key": "API-Key"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Der API-Key ist ungültig.",
+      "cannot_connect": "Die Preis-API ist nicht erreichbar.",
+      "no_tariff": "Für diesen Vertrag liegt (noch) kein dynamischer Tarif vor. Hast du den API-Key gerade erst erstellt, versuche es in ein paar Minuten erneut."
+    },
+    "abort": {
+      "already_configured": "Dieser API-Key ist bereits eingerichtet.",
+      "reauth_successful": "Der API-Key wurde aktualisiert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Einstellungen",
+        "data": {
+          "vat": "Mehrwertsteuer"
+        },
+        "data_description": {
+          "vat": "Die API liefert Nettopreise. Alle Preise werden mit diesem Satz hochgerechnet (wie tax in evcc). 0 zeigt Nettopreise."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "current_price": {
+        "name": "Strompreis aktuell"
+      },
+      "next_price": {
+        "name": "Strompreis nächste Viertelstunde"
+      },
+      "market_price": {
+        "name": "Börsenstrompreis aktuell"
+      },
+      "surcharge": {
+        "name": "Summe Preisbestandteile"
+      },
+      "network_fee": {
+        "name": "Netzentgelt § 14a Modul 3 aktuell"
+      },
+      "today_min": {
+        "name": "Strompreis heute minimal"
+      },
+      "today_max": {
+        "name": "Strompreis heute maximal"
+      },
+      "today_average": {
+        "name": "Strompreis heute Durchschnitt"
+      },
+      "base_price": {
+        "name": "Grundpreis"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "domain": "friesenwerk",
+  "name": "FriesenWerk",
+  "codeowners": ["@FruityJuice"],
+  "config_flow": true,
+  "documentation": "https://github.com/FriesenWerk/HomeAssistant-FriesenWerk",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/FriesenWerk/HomeAssistant-FriesenWerk/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
